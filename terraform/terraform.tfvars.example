@@ -1,0 +1,36 @@
+# AWS Configuration
+aws_region = "ap-south-1"
+environment = "prod"
+
+# Project Configuration
+project_name = "keyguardian"
+
+# Key Expiry Configuration
+key_expiry_days = 90
+
+# Gmail Configuration
+# Note: Gmail password MUST be stored in Secrets Manager BEFORE deploying
+# Create it with: aws secretsmanager create-secret --name keyguardian/gmail-password --secret-string "your-app-password"
+gmail_user              = "your_email@gmail.com"  # Your Gmail address
+gmail_password_secret_name = "keyguardian/gmail-password"  # Secret NAME (not the password itself!)
+alert_receiver          = "security-team@example.com"  # Where alerts will be sent
+
+# KMS Configuration
+kms_key_alias = "alias/keyguardian"
+
+# Secrets Manager Configuration
+secrets_prefix = "keyguardian/ec2/"
+
+# DynamoDB Configuration
+table_name = "keyguardian-audit-log"
+
+# Key Naming Pattern (Regex)
+key_naming_pattern = "^[a-z]+-[a-z]+-[a-z]+-keypair$"
+
+# Required Tags
+required_tags = ["Environment", "Team", "Owner"]
+
+# Cleanup Schedule (EventBridge cron expression)
+# Daily at 2 AM UTC
+cleanup_schedule = "cron(0 2 * * ? *)"
+

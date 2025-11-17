@@ -1,0 +1,69 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+!terraform.tfvars.example
+lambda_package.zip
+*.zip
+
+# Terraform Backend
+backend-setup/terraform.tfstate
+backend-setup/terraform.tfstate.backup
+backend-setup/terraform.tfvars
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+response.json
+
+# AWS
+.aws/
+
+# Private Keys & Certificates
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.pfx
+
+# Test Files
+test-key*.pem
+*-keypair.pem
+prod-*.pem
+
+# Sensitive Data
+secrets.json
+credentials.json
+config.json
+

@@ -1,0 +1,14 @@
+# S3 bucket name (must be globally unique across all AWS accounts)
+# Suggestion: use your account ID or company name as prefix
+# Example: keyguardian-tfstate-135459819872
+state_bucket_name = "keyguardian-tfstate-YOUR-ACCOUNT-ID"
+
+# DynamoDB table for state locking
+lock_table_name = "terraform-state-locks"
+
+# AWS region
+region = "ap-south-1"
+
+# Environment
+environment = "prod"
+
